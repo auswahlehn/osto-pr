@@ -22,6 +22,7 @@ Do not run it together with another ping remover or skill prediction mod.
 | `pr omni on` / `off` | Omnidirectional skills: hold W, A, S, D or an arrow key with Backstep, Fiery Escape, Teleport Jaunt, a charging dash and similar, and the skill goes that way (off by default; no separate omnidirectional mod needed) |
 | `pr lockon on` / `off` | Play lock-on skills early: the targeting, the target locks and the cast (off by default, new and still being tested) |
 | `pr dash on` / `off` | Play targeted dashes early (off by default) |
+| `pr cd on` / `off` | Cooldowns shortened by your ping, so a skill is back when the server has it ready and not a round trip later (on by default) |
 | `pr dump` | Save a log to the mod folder for bug reports |
 
 Settings are remembered between launches.
